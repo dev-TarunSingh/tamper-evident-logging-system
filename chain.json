@@ -1,0 +1,32 @@
+[
+  {
+    "index": 0,
+    "timestamp": "2026-04-02T07:44:25.206582+00:00",
+    "eventType": "LOG",
+    "description": "Logout done",
+    "metadata": {
+      "user": "system",
+      "ip": "-",
+      "resource": "-",
+      "severity": "INFO"
+    },
+    "prevHash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "hash": "e0cd27121537bbf08ae6c777d6ea9c95aa408932b3bbd63f048449c01618ebd3",
+    "tampered": false
+  },
+  {
+    "index": 1,
+    "timestamp": "2026-04-02T07:57:27.840657+00:00",
+    "eventType": "LOG",
+    "description": "Logout done",
+    "metadata": {
+      "user": "system",
+      "ip": "-",
+      "resource": "-",
+      "severity": "High"
+    },
+    "prevHash": "e0cd27121537bbf08ae6c777d6ea9c95aa408932b3bbd63f048449c01618ebd3",
+    "hash": "5db77ad73a9d0b214bdc4a781c1fddc7d26aceaa00fb208887c220d36b71a8d1",
+    "tampered": true
+  }
+]
